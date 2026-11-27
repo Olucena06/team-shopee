@@ -1,0 +1,651 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Team Shopee | Aulas</title>
+<meta name="description" content="Área de membros Team Shopee: 26 aulas na ordem para criar e vender na sua loja Shopee.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#ee4d2d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ee4d2d'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='900' font-size='26' fill='white' text-anchor='middle'%3ETS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --brand:#ee4d2d; --brand-2:#ff7337; --brand-ink:#c7381b; --brand-soft:#fff1ec;
+  --bg:#fbf7f4; --card:#ffffff; --ink:#1d1a18; --muted:#6f6763; --line:#efe5df; --ok:#16a36a;
+  --shadow:0 18px 40px -24px rgba(60,30,10,.35);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#141110; --card:#1e1a18; --ink:#f6efeb; --muted:#a99e98; --line:#2e2724; --brand-soft:#33201a; --brand-ink:#ff8a66;
+    --shadow:0 18px 40px -24px rgba(0,0,0,.8); color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#141110; --card:#1e1a18; --ink:#f6efeb; --muted:#a99e98; --line:#2e2724; --brand-soft:#33201a; --brand-ink:#ff8a66;
+  --shadow:0 18px 40px -24px rgba(0,0,0,.8); color-scheme: dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.5}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+
+/* topo */
+.top{position:sticky;top:0;z-index:30;background:color-mix(in oklab,var(--card) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0}
+.mark{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;font-size:14px;box-shadow:0 8px 20px -10px var(--brand)}
+.logo b{font-size:18px;letter-spacing:-.02em}
+.logo b span{color:var(--brand)}
+.top-progress{margin-left:auto;display:flex;align-items:center;gap:12px;min-width:0}
+.top-progress .lbl{font-size:13px;color:var(--muted);white-space:nowrap}
+.top-progress .lbl strong{color:var(--ink)}
+.bar{position:relative;height:8px;border-radius:99px;background:color-mix(in oklab,var(--brand) 14%,transparent);overflow:hidden}
+.bar>i{position:absolute;inset:0 auto 0 0;width:0;border-radius:inherit;background:linear-gradient(90deg,var(--brand),var(--brand-2));transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.top-progress .bar{width:180px}
+@media (max-width:560px){.top-progress .bar{width:90px}.top-progress .lbl span{display:none}}
+
+/* home */
+.hero{padding:36px 0 8px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--brand)}
+.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.05;letter-spacing:-.035em;margin:10px 0 10px}
+.hero p{color:var(--muted);max-width:620px;margin:0;font-size:17px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:99px;background:var(--card);border:1px solid var(--line);font-size:14px;font-weight:600}
+.chip svg{width:16px;height:16px;color:var(--brand)}
+
+.continue{margin:28px 0 8px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:0;background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:var(--shadow);text-decoration:none;transition:transform .25s ease}
+.continue:hover{transform:translateY(-2px)}
+.continue .cover{position:relative;aspect-ratio:16/9;background:#111}
+.continue .info{padding:24px;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.continue h2{margin:0;font-size:24px;letter-spacing:-.02em;line-height:1.2}
+.continue .info p{margin:0;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;padding:0 22px;border-radius:99px;border:0;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:700;box-shadow:0 12px 26px -14px var(--brand);text-decoration:none;transition:transform .2s ease,filter .2s ease}
+.btn:hover{filter:brightness(1.05);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);box-shadow:none}
+.btn svg{width:18px;height:18px}
+@media (max-width:760px){.continue{grid-template-columns:1fr}.continue .info{padding:18px}}
+
+.module{margin:34px 0 0}
+.module-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:14px}
+.module-head h3{margin:0;font-size:20px;letter-spacing:-.02em}
+.module-head small{display:block;color:var(--brand);font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.module-meta{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:13px;white-space:nowrap}
+.module-meta .bar{width:90px;height:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.card{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:color-mix(in oklab,var(--brand) 40%,var(--line))}
+.thumb{position:relative;aspect-ratio:16/9;background:linear-gradient(135deg,#2a1d18,#120d0b);overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}
+.card:hover .thumb img{transform:scale(1.04)}
+.thumb .play{position:absolute;inset:0;display:grid;place-items:center;opacity:0;transition:opacity .25s ease;background:rgba(0,0,0,.25)}
+.card:hover .thumb .play{opacity:1}
+.play span{width:52px;height:52px;border-radius:99px;background:rgba(255,255,255,.95);display:grid;place-items:center;box-shadow:0 10px 24px -10px rgba(0,0,0,.6)}
+.play svg{width:22px;height:22px;color:var(--brand);margin-left:3px}
+.badge{position:absolute;bottom:8px;right:8px;background:rgba(0,0,0,.72);color:#fff;font-size:12px;font-weight:700;padding:2px 8px;border-radius:8px}
+.num{position:absolute;top:8px;left:8px;background:var(--brand);color:#fff;font-size:12px;font-weight:800;padding:2px 9px;border-radius:8px}
+.done-tag{position:absolute;top:8px;right:8px;background:var(--ok);color:#fff;font-size:12px;font-weight:700;padding:2px 9px;border-radius:8px;display:none;align-items:center;gap:4px}
+.card.done .done-tag{display:inline-flex}
+.thumb .line{position:absolute;left:0;right:0;bottom:0;height:4px;background:rgba(255,255,255,.25)}
+.thumb .line i{display:block;height:100%;width:0;background:var(--brand);transition:width .5s ease}
+.card.done .thumb .line i{background:var(--ok)}
+.card .body{padding:12px 14px 14px}
+.card h4{margin:0;font-size:15px;line-height:1.35;letter-spacing:-.01em}
+
+/* aula */
+.lesson{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:24px;padding:24px 0 48px}
+@media (max-width:980px){.lesson{grid-template-columns:1fr}}
+.back{display:inline-flex;align-items:center;gap:6px;color:var(--muted);text-decoration:none;font-weight:600;font-size:14px;margin:18px 0 0}
+.back:hover{color:var(--ink)}
+.back svg{width:18px;height:18px}
+.player{position:relative;border-radius:20px;overflow:hidden;background:#000;box-shadow:var(--shadow);aspect-ratio:16/9}
+.player video{width:100%;height:100%;display:block;background:#000}
+.next-overlay{position:absolute;inset:0;display:none;place-items:center;background:rgba(10,6,4,.82);color:#fff;text-align:center;padding:20px}
+.next-overlay.show{display:grid}
+.next-overlay h5{margin:6px 0 16px;font-size:20px}
+.ring{width:72px;height:72px;margin:0 auto 6px;position:relative}
+.ring svg{width:72px;height:72px;transform:rotate(-90deg)}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:22px}
+.next-overlay .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.next-overlay .btn.ghost{color:#fff;border-color:rgba(255,255,255,.35)}
+
+.watch{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.watch .head{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-bottom:8px}
+.watch .head strong{color:var(--ink)}
+.watch .bar{height:10px}
+.panel{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.panel .eyebrow{font-size:11px}
+.panel h1{margin:6px 0 8px;font-size:clamp(22px,3vw,28px);line-height:1.2;letter-spacing:-.025em}
+.panel p{margin:0;color:var(--muted);font-size:16px}
+.links{margin-top:16px;background:var(--brand-soft);border-radius:14px;padding:14px 16px}
+.links b{display:block;font-size:14px;margin-bottom:6px}
+.links a{display:flex;align-items:center;gap:8px;padding:6px 0;color:var(--brand-ink);font-weight:700;text-decoration:none;word-break:break-word}
+.links a:hover{text-decoration:underline}
+.links svg{width:16px;height:16px;flex-shrink:0}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.actions .btn{flex:1 1 auto}
+@media (min-width:600px){.actions .btn{flex:0 0 auto}}
+.btn.isdone{background:var(--ok);box-shadow:0 12px 26px -14px var(--ok)}
+
+.side{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;align-self:start}
+@media (min-width:981px){.side{position:sticky;top:80px;max-height:calc(100vh - 100px);overflow:auto}}
+.side-head{padding:16px;border-bottom:1px solid var(--line)}
+.side-head b{display:block;font-size:15px}
+.side-head .row{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin:6px 0 8px}
+.side h6{margin:0;padding:12px 16px 6px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.item{display:flex;align-items:center;gap:12px;padding:10px 16px;text-decoration:none;border-left:3px solid transparent;transition:background .2s ease}
+.item:hover{background:color-mix(in oklab,var(--brand) 6%,transparent)}
+.item.active{background:var(--brand-soft);border-left-color:var(--brand)}
+.item .st{flex-shrink:0;width:30px;height:30px;position:relative}
+.item .st svg{width:30px;height:30px;transform:rotate(-90deg)}
+.item .st em{position:absolute;inset:0;display:grid;place-items:center;font-style:normal;font-size:11px;font-weight:800;color:var(--muted)}
+.item.done .st em{color:#fff}
+.item .tt{flex:1;min-width:0;font-size:14px;line-height:1.35}
+.item.active .tt{font-weight:700;color:var(--brand-ink)}
+.item .du{font-size:12px;color:var(--muted)}
+
+footer{padding:30px 0 40px;text-align:center;color:var(--muted);font-size:13px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,120px);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:99px;font-weight:700;font-size:14px;z-index:60;transition:transform .4s cubic-bezier(.2,.8,.2,1);box-shadow:0 18px 40px -20px rgba(0,0,0,.6);max-width:calc(100% - 32px);text-align:center}
+.toast.show{transform:translate(-50%,0)}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:70}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* abas */
+.tabs{display:flex;gap:4px;padding:4px;border-radius:99px;background:color-mix(in oklab,var(--ink) 5%,transparent);border:1px solid var(--line)}
+.tabs a{padding:6px 14px;border-radius:99px;text-decoration:none;font-size:14px;font-weight:600;color:var(--muted);white-space:nowrap}
+.tabs a.on{background:var(--card);color:var(--brand-ink);box-shadow:0 2px 8px -4px rgba(0,0,0,.25)}
+@media (max-width:560px){
+  .top .wrap{gap:10px}
+  .logo b{display:none}
+  .tabs a{padding:6px 11px;font-size:13px}
+  .top-progress .bar{width:56px}
+}
+
+/* módulo 6 bloqueado */
+.nb{white-space:nowrap}
+.lockbox{margin:0 0 14px;background:var(--brand-soft);border:1px solid color-mix(in oklab,var(--brand) 30%,var(--line));border-radius:16px;padding:14px 16px}
+.lockbox .row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.lockbox b{display:flex;align-items:center;gap:8px;color:var(--brand-ink);font-size:14px}
+.lockbox b svg{width:16px;height:16px;flex-shrink:0}
+.lockbox small{color:var(--muted);font-weight:700;font-size:12px}
+.lockbox .bar{height:6px;margin-top:10px}
+.card.locked{pointer-events:auto}
+.card.locked .thumb{filter:grayscale(1);opacity:.55}
+.card.locked h4{color:var(--muted)}
+.lockico{position:absolute;inset:0;display:grid;place-items:center}
+.lockico span{width:44px;height:44px;border-radius:99px;background:rgba(255,255,255,.95);display:grid;place-items:center;color:var(--brand)}
+.lockico svg{width:20px;height:20px}
+.soon{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.soon span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:6px 12px;border-radius:99px}
+.lockpage{max-width:640px;margin:40px auto;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:32px 24px;text-align:center;box-shadow:var(--shadow)}
+.lockpage .ic{width:56px;height:56px;margin:0 auto 14px;border-radius:16px;background:var(--brand-soft);display:grid;place-items:center;color:var(--brand)}
+.lockpage .ic svg{width:26px;height:26px}
+.lockpage h1{margin:8px 0;font-size:clamp(22px,4vw,30px);line-height:1.2;letter-spacing:-.025em}
+.lockpage p{color:var(--muted);margin:0 0 18px}
+.lockpage .lockbox{text-align:left}
+.item.locked{opacity:.55}
+
+/* premiações */
+.pcard{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:var(--shadow)}
+.sales-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap}
+.sales-head .t{display:flex;gap:12px;align-items:center}
+.sales-head .t .ic{width:44px;height:44px;border-radius:12px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;flex-shrink:0}
+.sales-head .t .ic svg{width:22px;height:22px}
+.sales-head b{display:block;font-size:17px}
+.sales-head small{color:var(--muted)}
+.big{font-size:clamp(26px,4vw,34px);font-weight:800;color:var(--brand-ink);letter-spacing:-.02em;white-space:nowrap}
+.money{display:flex;align-items:center;gap:8px;max-width:340px;margin:16px 0 14px;background:color-mix(in oklab,var(--brand) 5%,var(--bg));border:1px solid var(--line);border-radius:14px;padding:0 16px;height:56px}
+.money:focus-within{border-color:var(--brand)}
+.money span{color:var(--muted);font-weight:700;font-size:18px}
+.money input{border:0;outline:0;background:transparent;font:inherit;font-size:22px;font-weight:800;color:var(--ink);width:100%;min-width:0}
+.goal-row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13px}
+.goal-row .left{color:var(--brand-ink);font-weight:700}
+.goal-row .right{color:var(--muted)}
+.gbar{position:relative;margin-top:26px}
+.gbar .bar{height:16px}
+.gbar .mk{position:absolute;top:-20px;transform:translateX(-50%);font-size:11px;font-weight:800;color:var(--muted);white-space:nowrap}
+.gbar .mk.end{transform:translateX(-100%)}
+.gbar .tick{position:absolute;top:0;bottom:0;width:2px;background:var(--card);opacity:.9}
+.hint{margin:12px 0 0;color:var(--muted);font-size:13px}
+.awards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.award{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:box-shadow .3s ease,border-color .3s ease}
+.award.won{border-color:color-mix(in oklab,var(--ok) 50%,var(--line));box-shadow:0 18px 40px -24px var(--ok)}
+.award .pic{position:relative;aspect-ratio:16/10;background:var(--brand-soft);display:grid;place-items:center;overflow:hidden}
+.award .pic img{height:100%;width:auto;max-width:100%;object-fit:cover;transition:filter .5s ease,opacity .5s ease}
+.award:not(.won) .pic img{filter:blur(7px) grayscale(1);opacity:.6}
+.award .tag{position:absolute;top:12px;right:12px;display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border-radius:99px;font-size:12px;font-weight:800;background:var(--card);color:var(--ink);box-shadow:0 4px 14px -6px rgba(0,0,0,.35)}
+.award .tag svg{width:13px;height:13px}
+.award.won .tag{background:var(--ok);color:#fff}
+.award .bd{padding:18px 20px}
+.award .bd small{color:var(--brand);font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.award .bd h3{margin:4px 0 6px;font-size:20px;letter-spacing:-.02em}
+.award .bd p{margin:0;color:var(--muted);font-size:14px}
+.award .st{display:flex;align-items:center;gap:14px;margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
+.award .rg{position:relative;width:56px;height:56px;flex-shrink:0}
+.award .rg svg{width:56px;height:56px;transform:rotate(-90deg)}
+.award .rg b{position:absolute;inset:0;display:grid;place-items:center;font-size:13px}
+.award .st strong{display:block;font-size:15px}
+.award .st span{color:var(--muted);font-size:13px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.step{display:flex;gap:12px;align-items:center;position:relative}
+.step .n{width:36px;height:36px;border-radius:99px;background:var(--brand-soft);color:var(--brand-ink);display:grid;place-items:center;font-weight:800;flex-shrink:0}
+.step b{display:block;font-size:14px}
+.step em{font-style:normal;color:var(--ok);font-weight:800}
+@media (max-width:700px){.steps{grid-template-columns:1fr}}
+.resgate{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.btn.wa{background:#1a9e5f;box-shadow:0 12px 26px -14px #1a9e5f}
+.sec{margin-top:30px}
+.sec h2{margin:4px 0 14px;font-size:24px;letter-spacing:-.02em}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#/"><span class="mark">TS</span><b>Team <span>Shopee</span></b></a>
+    <nav class="tabs"><a href="#/" id="tabAulas" class="on">Aulas</a><a href="#/premiacoes" id="tabPrem">Premiações</a></nav>
+    <div class="top-progress" title="Seu progresso no curso">
+      <div class="lbl"><span>Seu progresso </span><strong id="topPct">0%</strong></div>
+      <div class="bar"><i id="topBar"></i></div>
+    </div>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer>Team Shopee · Aulas exclusivas para alunos</footer>
+<div class="toast" id="toast"></div>
+<canvas id="confetti"></canvas>
+
+<script>
+const MODULES = [{"title": "Boas-vindas e o Shop Center por dentro", "lessons": [{"n": 1, "t": "Boas-vindas ao desafio da Shopee", "d": "1:36", "s": "Quem somos, como funciona o desafio da Shopee e o compromisso de subir os anúncios na quantidade indicada e aquecer a loja."}, {"n": 2, "t": "Por que usamos o Shop Center", "d": "0:56", "s": "Por que o curso usa o Shop Center para a logística, e não outros sistemas."}, {"n": 3, "t": "Primeiro acesso e fornecedores", "d": "2:05", "s": "Como criar sua conta no Shop Center e adicionar os fornecedores gratuitos."}, {"n": 4, "t": "Quantas lojas ter e cuidados no começo", "d": "1:20", "s": "Por que ter até 3 lojas, como fazer o aquecimento aos poucos (5 anúncios no primeiro dia) e por que nunca usar descrição enganosa."}, {"n": 5, "t": "Tour pelo sistema: painel e integração", "d": "2:51", "s": "Um tour pelo painel de vendas e pela aba Integração, onde você conecta sua loja da Shopee depois de criada."}, {"n": 6, "t": "Pedidos e o que significa cada status", "d": "2:02", "s": "As abas Visão geral, Publicar e Pedidos, e o que significa cada status do pedido, de aguardando pagamento até entregue."}, {"n": 7, "t": "Automações, fornecedores e catálogo", "d": "1:40", "s": "As automações que vale deixar ligadas (estoque, preço e alerta de estoque baixo) e como usar fornecedores e catálogo para salvar produtos."}, {"n": 8, "t": "Por que confiar no método e resultados de alunos", "d": "1:55", "s": "Por que o método só indica o que dá resultado, com o caso de uma aluna que passou de R$ 10 mil em vendas."}]}, {"title": "Criando sua loja na Shopee", "lessons": [{"n": 9, "t": "Criar sua loja: CPF, CNPJ e 3 lojas", "d": "1:18", "s": "Você não precisa de CNPJ para começar, o CPF basta. Cada CPF abre uma loja, então as 3 lojas usam CPFs de pessoas de confiança."}, {"n": 10, "t": "Cadastro de vendedor na Shopee passo a passo", "d": "1:48", "s": "O cadastro de vendedor no computador ou no celular: dados pessoais, documento, verificação facial no app Shopee Seller e nome da loja."}, {"n": 11, "t": "Qual endereço usar e como funciona o envio", "d": "3:07", "s": "Por que usar o seu próprio endereço na loja e como o fornecedor recebe a etiqueta paga e posta o pedido."}, {"n": 12, "t": "Finalizar o cadastro e aprovação da loja", "d": "0:58", "s": "Os últimos dados do cadastro (contato, endereço, e-mail e telefone) e o prazo de aprovação da loja, que costuma ser de 1 a 2 horas."}]}, {"title": "Acompanhamento", "lessons": [{"n": 13, "t": "Acompanhamento: suporte pelo WhatsApp", "d": "1:31", "s": "Como funciona o acompanhamento pelo WhatsApp com a equipe para tirar suas dúvidas rápido."}, {"n": 14, "t": "Aulas, material de apoio e atendimento individual", "d": "2:27", "s": "Como você recebe as aulas e o material de apoio, e por que as dúvidas são tiradas no individual, sem grupos misturados."}]}, {"title": "Escolher, anunciar e precificar produtos", "lessons": [{"n": 15, "t": "Como salvar produtos do catálogo", "d": "1:21", "s": "Integrar os fornecedores, abrir o catálogo e sempre salvar o produto antes de publicar."}, {"n": 16, "t": "Como escolher produtos que vendem", "d": "2:03", "s": "A diferença entre custo, preço sugerido e lucro estimado, e por que começar com 5 a 10 produtos por dia entre R$ 5 e R$ 20."}, {"n": 17, "t": "Como a Shopee entrega seus anúncios", "d": "2:19", "s": "Como a Shopee distribui seus anúncios de graça (a dinâmica da pizza) e por que cliques e produto barato fazem o anúncio crescer."}, {"n": 18, "t": "Título que vende e margem de 1%", "d": "3:48", "s": "Como montar um anúncio no Shop Center: produto barato, título mais atrativo e margem inicial baixa de 1%."}, {"n": 19, "t": "Fotos que vendem com ChatGPT", "d": "2:47", "s": "Como usar o ChatGPT para criar fotos mais atrativas do produto e se destacar dos anúncios com fotos iguais."}, {"n": 20, "t": "Margem de lucro: quanto ganhar por venda", "d": "2:10", "s": "Começar com 1% para ganhar reputação e depois subir para 5%, 10%, 20% ou mais, olhando o lucro em reais por venda."}, {"n": 21, "t": "Preço, concorrência e sua fatia na Shopee", "d": "2:09", "s": "Duas estratégias de preço (margem maior ou mais volume) e por que há espaço para todos venderem o mesmo produto."}, {"n": 22, "t": "Variações e publicar o anúncio", "d": "1:12", "s": "Como promover o anúncio, adicionar variações (tamanhos) e publicar na Shopee com um clique."}]}, {"title": "Dúvidas mais comuns", "lessons": [{"n": 23, "t": "Dúvidas: endereço, conta e quantos anúncios", "d": "3:08", "s": "Qual endereço cadastrar, como criar a conta de vendedor e quantos anúncios subir."}, {"n": 24, "t": "Dúvidas: nota fiscal, devolução e estoque", "d": "1:35", "s": "De onde sai o produto, nota fiscal automática, quem responde por extravio e devolução e a sincronização de estoque."}, {"n": 25, "t": "Dúvidas: catálogo, Mercado Livre e fornecedores", "d": "3:07", "s": "Por que o catálogo começa pequeno e cresce em poucos dias, e por que o foco agora é a Shopee e não o Mercado Livre."}, {"n": 26, "t": "Dúvidas: limite de produtos e como sacar", "d": "1:27", "s": "O erro de limite de produtos em loja nova (pause 24 horas) e como o dinheiro cai na carteira para saque depois que o cliente recebe."}]}];
+const MEDIA = {"01": {"v": "aulas/01.mp4", "c": "capas/01.jpg"}, "02": {"v": "aulas/02.mp4", "c": "capas/02.jpg"}, "03": {"v": "aulas/03.mp4", "c": "capas/03.jpg"}, "04": {"v": "aulas/04.mp4", "c": "capas/04.jpg"}, "05": {"v": "aulas/05.mp4", "c": "capas/05.jpg"}, "06": {"v": "aulas/06.mp4", "c": "capas/06.jpg"}, "07": {"v": "aulas/07.mp4", "c": "capas/07.jpg"}, "08": {"v": "aulas/08.mp4", "c": "capas/08.jpg"}, "09": {"v": "aulas/09.mp4", "c": "capas/09.jpg"}, "10": {"v": "aulas/10.mp4", "c": "capas/10.jpg"}, "11": {"v": "aulas/11.mp4", "c": "capas/11.jpg"}, "12": {"v": "aulas/12.mp4", "c": "capas/12.jpg"}, "13": {"v": "aulas/13.mp4", "c": "capas/13.jpg"}, "14": {"v": "aulas/14.mp4", "c": "capas/14.jpg"}, "15": {"v": "aulas/15.mp4", "c": "capas/15.jpg"}, "16": {"v": "aulas/16.mp4", "c": "capas/16.jpg"}, "17": {"v": "aulas/17.mp4", "c": "capas/17.jpg"}, "18": {"v": "aulas/18.mp4", "c": "capas/18.jpg"}, "19": {"v": "aulas/19.mp4", "c": "capas/19.jpg"}, "20": {"v": "aulas/20.mp4", "c": "capas/20.jpg"}, "21": {"v": "aulas/21.mp4", "c": "capas/21.jpg"}, "22": {"v": "aulas/22.mp4", "c": "capas/22.jpg"}, "23": {"v": "aulas/23.mp4", "c": "capas/23.jpg"}, "24": {"v": "aulas/24.mp4", "c": "capas/24.jpg"}, "25": {"v": "aulas/25.mp4", "c": "capas/25.jpg"}, "26": {"v": "aulas/26.mp4", "c": "capas/26.jpg"}};
+const LINKS = [
+  { label: "Criar minha conta de vendedor na Shopee", href: "https://seller.shopee.com.br/account/signup" },
+  { label: "Entrar no Shop Center", href: "https://shopcenter.cloud/auth" }
+];
+
+const LESSONS = MODULES.flatMap((m, mi) => m.lessons.map(l => ({ ...l, mi })));
+
+/* módulo 6: libera 96h depois da primeira aula; não entra no progresso das 26 */
+const ESCALA = { title: "Escala Shopee: de R$ 50 a R$&nbsp;1.000 por dia", lessons: [
+  { n: 27, t: "O que fazer depois da primeira venda", s: "O passo a passo logo após a primeira venda: conferir o pedido, pagar o fornecedor pela carteira e acompanhar até a entrega." },
+  { n: 28, t: "Como sair dos R$ 50 para os R$&nbsp;1.000 por dia", s: "A rotina de anúncios, reputação e margem para multiplicar as vendas diárias com segurança." },
+  { n: 29, t: "Como funciona o envio do fornecedor", s: "Do pedido na Shopee até a postagem: etiqueta, prazo de envio e o que fazer se algo atrasar." },
+  { n: 30, t: "Financeiro: carteira e envios no Shop Center", s: "Como colocar saldo na carteira, pagar os envios e acompanhar o lucro de cada venda." },
+  { n: 31, t: "Como ganhar crédito com o Shop Center", s: "Envie seus 10 primeiros pedidos pagando pela carteira e ganhe R$ 300 de crédito. Mais 20 vendas liberam R$ 500, e depois vem o crédito de R$ 1.000." },
+  { n: 32, t: "Como ter 3 lojas ao mesmo tempo", s: "Como organizar 3 lojas na Shopee sem misturar anúncios, estoque e pedidos." },
+  { n: 33, t: "Como escalar sua operação para o Mercado Livre", s: "Quando e como levar os produtos que já vendem na Shopee para o Mercado Livre." }
+].map(l => ({ ...l, d: "", mi: 5, esc: true })) };
+const ALL = LESSONS.concat(ESCALA.lessons);
+const html2text = s => s.replace(/&nbsp;/g, " ");
+const START_KEY = "teamshopee:inicio", UNLOCK_MS = 96 * 3600 * 1000, DAY = 86400000;
+function getStart() { try { return localStorage.getItem(START_KEY); } catch (e) { return null; } }
+function setStartIfMissing() { if (!getStart()) { try { localStorage.setItem(START_KEY, new Date().toISOString()); } catch (e) {} } }
+function unlock() {
+  const s = getStart(); const t = s ? Date.parse(s) : NaN;
+  if (!s || isNaN(t)) return { started: false, locked: true, left: UNLOCK_MS, day: 0, frac: 0 };
+  const el = Date.now() - t, left = Math.max(0, UNLOCK_MS - el);
+  return { started: true, locked: left > 0, left, day: Math.min(4, Math.floor(el / DAY) + 1), frac: Math.min(1, el / UNLOCK_MS) };
+}
+const plural = (n, a, b) => n + " " + (n === 1 ? a : b);
+function lockBox() {
+  const u = unlock();
+  const lockSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
+  if (!u.started) return `<div class="lockbox"><div class="row"><b>${lockSvg}Libera 4 dias depois que você começar a primeira aula</b></div><div class="bar"><i style="width:0%"></i></div></div>`;
+  const d = Math.floor(u.left / DAY), h = Math.floor((u.left % DAY) / 3600000);
+  return `<div class="lockbox"><div class="row"><b>${lockSvg}Módulo liberado em ${plural(d, "dia", "dias")} e ${plural(h, "hora", "horas")}</b><small>Dia ${u.day} de 4</small></div><div class="bar"><i style="width:${Math.round(u.frac * 100)}%"></i></div></div>`;
+}
+const LOCK_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
+const pad = n => String(n).padStart(2, "0");
+const media = n => MEDIA[pad(n)] || {};
+const secs = d => { const [m, s] = d.split(":").map(Number); return m * 60 + s; };
+const TOTAL_MIN = Math.round(LESSONS.reduce((a, l) => a + secs(l.d), 0) / 60);
+
+// progresso salvo só no navegador do aluno
+const KEY = "teamshopee:v1";
+let state = { p: {}, last: 0 };
+try { state = Object.assign(state, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} };
+if (Object.keys(state.p || {}).length > 0) setStartIfMissing();
+const rec = n => state.p[n] || (state.p[n] = { pct: 0, t: 0, done: false });
+const pctOf = n => (state.p[n] && state.p[n].done) ? 100 : Math.round((state.p[n] && state.p[n].pct) || 0);
+const doneCount = () => LESSONS.filter(l => state.p[l.n] && state.p[l.n].done).length;
+const coursePct = () => Math.round(LESSONS.reduce((a, l) => a + pctOf(l.n), 0) / LESSONS.length);
+
+const icon = {
+  play: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>',
+  ext: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M10 14 20 4"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg>',
+  check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>',
+  left: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>',
+  right: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>',
+  clock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+  book: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></svg>',
+  trophy: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3a3 3 0 0 1-3 4M7 5H4a3 3 0 0 0 3 4"/></svg>'
+};
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const ring = (pct, done, size = 30) => {
+  const r = size / 2 - 3, c = 2 * Math.PI * r;
+  return `<svg viewBox="0 0 ${size} ${size}"><circle cx="${size/2}" cy="${size/2}" r="${r}" fill="${done ? "var(--ok)" : "none"}" stroke="var(--line)" stroke-width="3"/>` +
+    (done ? "" : `<circle cx="${size/2}" cy="${size/2}" r="${r}" fill="none" stroke="var(--brand)" stroke-width="3" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${c * (1 - pct / 100)}"/>`) + `</svg>`;
+};
+
+function updateTop() {
+  const p = coursePct();
+  document.getElementById("topPct").textContent = p + "%";
+  document.getElementById("topBar").style.width = p + "%";
+}
+
+function toast(msg) {
+  const t = document.getElementById("toast");
+  t.textContent = msg; t.classList.add("show");
+  clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove("show"), 2600);
+}
+
+function cover(l) {
+  const c = media(l.n).c;
+  return c ? `<img src="${esc(c)}" alt="" loading="lazy" onerror="this.remove()">` : "";
+}
+
+/* ---------- página inicial ---------- */
+function renderHome() {
+  const done = doneCount();
+  const next = LESSONS.find(l => !(state.p[l.n] && state.p[l.n].done)) || LESSONS[0];
+  const started = Object.keys(state.p).length > 0;
+  const np = pctOf(next.n);
+  let html = `
+  <section class="hero">
+    <span class="eyebrow">Área de membros</span>
+    <h1>Bem-vindo ao <span style="color:var(--brand)">Team Shopee</span></h1>
+    <p>Assista na ordem. Cada aula é curta e direta, e o seu progresso fica salvo neste aparelho.</p>
+    <div class="stats">
+      <span class="chip">${icon.book}${LESSONS.length} aulas em ${MODULES.length + 1} módulos</span>
+      <span class="chip">${icon.clock}${TOTAL_MIN} minutos no total</span>
+      <span class="chip">${icon.check}${done} de ${LESSONS.length} concluídas</span>
+    </div>
+  </section>
+  <a class="continue" href="#/aula/${next.n}">
+    <div class="cover thumb">${cover(next)}<div class="play" style="opacity:1"><span>${icon.play}</span></div><span class="num">Aula ${pad(next.n)}</span><span class="badge">${next.d}</span><div class="line"><i style="width:${np}%"></i></div></div>
+    <div class="info">
+      <span class="eyebrow">${done === LESSONS.length ? "Curso concluído, reveja quando quiser" : started ? "Continue de onde parou" : "Comece por aqui"}</span>
+      <h2>${esc(next.t)}</h2>
+      <p>${esc(next.s)}</p>
+      <div><span class="btn">${icon.play}${started ? "Continuar" : "Começar agora"}</span></div>
+    </div>
+  </a>`;
+  MODULES.forEach((m, mi) => {
+    const mDone = m.lessons.filter(l => state.p[l.n] && state.p[l.n].done).length;
+    const mPct = Math.round(m.lessons.reduce((a, l) => a + pctOf(l.n), 0) / m.lessons.length);
+    html += `<section class="module">
+      <div class="module-head"><div><small>Módulo ${mi + 1}</small><h3>${esc(m.title)}</h3></div>
+      <div class="module-meta">${mDone}/${m.lessons.length}<div class="bar"><i style="width:${mPct}%"></i></div></div></div>
+      <div class="grid">` +
+      m.lessons.map(l => {
+        const d = state.p[l.n] && state.p[l.n].done;
+        return `<a class="card${d ? " done" : ""}" href="#/aula/${l.n}">
+          <div class="thumb">${cover(l)}<div class="play"><span>${icon.play}</span></div><span class="num">${pad(l.n)}</span><span class="done-tag">✓ Assistida</span><span class="badge">${l.d}</span><div class="line"><i style="width:${pctOf(l.n)}%"></i></div></div>
+          <div class="body"><h4>${esc(l.t)}</h4></div></a>`;
+      }).join("") + `</div></section>`;
+  });
+  const u = unlock();
+  html += `<section class="module">
+    <div class="module-head"><div><small>Módulo ${MODULES.length + 1} ${u.locked ? "🔒" : ""}</small><h3>${ESCALA.title}</h3><p style="margin:4px 0 0;color:var(--muted);font-size:14px;max-width:560px">Este módulo é mais avançado. Ele libera 4 dias depois que você começa, para você aplicar antes as etapas anteriores.</p></div>
+    <div class="module-meta">${u.locked ? "Bloqueado" : ESCALA.lessons.length + " aulas"}</div></div>
+    ${u.locked ? lockBox() : ""}
+    <div class="grid">` + ESCALA.lessons.map(l => `<a class="card${u.locked ? " locked" : ""}" href="#/aula/${l.n}" aria-label="${u.locked ? "Aula bloqueada: " : ""}${esc(html2text(l.t))}">
+      <div class="thumb"><span class="num">${pad(l.n)}</span>${u.locked ? `<div class="lockico"><span>${LOCK_SVG}</span></div>` : `<div class="soon"><span>Em breve</span></div>`}</div>
+      <div class="body"><h4>${l.t}</h4></div></a>`).join("") + `</div></section>`;
+  app.innerHTML = html;
+  document.title = "Team Shopee | Aulas";
+  updateTop();
+}
+
+/* ---------- aula ---------- */
+let video = null, countdown = null;
+function renderLesson(n) {
+  const l = ALL.find(x => x.n === n);
+  if (!l) { location.hash = "#/"; return; }
+  if (l.esc && unlock().locked) { renderLocked(l); return; }
+  if (!l.esc) { setStartIfMissing(); state.last = n; save(); }
+  const list = l.esc ? ESCALA.lessons : LESSONS;
+  const i = list.indexOf(l), prev = l.esc && i === 0 ? LESSONS[LESSONS.length - 1] : list[i - 1], next = list[i + 1];
+  const m = media(n);
+  const r = rec(n);
+  app.innerHTML = `
+  <a class="back" href="#/">${icon.left}Todas as aulas</a>
+  <div class="lesson">
+    <section>
+      <div class="player">
+        ${m.v ? `<video id="vid" controls playsinline preload="metadata" ${m.c ? `poster="${esc(m.c)}"` : ""} controlsList="nodownload" disablePictureInPicture="false"><source src="${esc(m.v)}" type="video/mp4"></video>`
+              : `<div style="display:grid;place-items:center;height:100%;color:#fff;text-align:center;padding:20px"><div><b style="font-size:18px">Esta aula entra no ar em breve</b></div></div>`}
+        <div class="next-overlay" id="nextOv">
+          ${next ? `<div><div class="ring" id="ring"><svg viewBox="0 0 72 72"><circle cx="36" cy="36" r="32" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="5"/><circle id="ringArc" cx="36" cy="36" r="32" fill="none" stroke="#ff7337" stroke-width="5" stroke-linecap="round" stroke-dasharray="201" stroke-dashoffset="0"/></svg><b id="ringN">5</b></div>
+            <div style="opacity:.75;font-size:13px">Próxima aula</div><h5>${pad(next.n)} · ${esc(next.t)}</h5>
+            <div class="row"><a class="btn" href="#/aula/${next.n}">${icon.play}Assistir agora</a><button class="btn ghost" id="cancelNext">Ficar aqui</button></div></div>`
+          : `<div><div style="color:#ffb199">${icon.trophy.replace('<svg','<svg width="56" height="56"')}</div><h5>Parabéns, você concluiu o Team Shopee!</h5><div class="row"><a class="btn" href="#/">Ver todas as aulas</a></div></div>`}
+        </div>
+      </div>
+      <div class="watch"${l.esc ? ' style="display:none"' : ""}>
+        <div class="head"><span>Progresso desta aula</span><strong id="lp">${pctOf(n)}%</strong></div>
+        <div class="bar"><i id="lpBar" style="width:${pctOf(n)}%"></i></div>
+      </div>
+      <div class="panel">
+        <span class="eyebrow">Módulo ${l.mi + 1} · Aula ${pad(n)}${l.esc ? "" : " de " + LESSONS.length}</span>
+        <h1>${l.esc ? l.t : esc(l.t)}</h1>
+        <p>${esc(l.s)}</p>
+        ${l.esc ? "" : `<div class="links"><b>Links úteis</b>${LINKS.map(k => `<a href="${k.href}" target="_blank" rel="noopener noreferrer">${icon.ext}${esc(k.label)}</a>`).join("")}</div>`}
+        <div class="actions">
+          ${prev ? `<a class="btn ghost" href="#/aula/${prev.n}">${icon.left}Anterior</a>` : ""}
+          ${l.esc ? (next ? `<a class="btn ghost" href="#/aula/${next.n}">Próxima${icon.right}</a>` : "") : `<button class="btn${r.done ? " isdone" : ""}" id="doneBtn">${r.done ? icon.check + "Aula concluída" : icon.check + (next ? "Concluir e ir para a próxima" : "Concluir curso")}</button>`}
+        </div>
+      </div>
+    </section>
+    <aside class="side" id="side"></aside>
+  </div>`;
+  renderSide(n);
+  document.title = `${pad(n)} · ${html2text(l.t)} | Team Shopee`;
+  updateTop();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+
+  const db = document.getElementById("doneBtn");
+  if (db) db.onclick = () => {
+    const was = rec(n).done;
+    if (was && !next) { location.hash = "#/"; return; }
+    markDone(n);
+    if (next) location.hash = `#/aula/${next.n}`;
+  };
+
+  video = document.getElementById("vid");
+  if (!video) return;
+  let lastSave = 0;
+  video.addEventListener("loadedmetadata", () => {
+    if (r.t > 5 && !r.done && r.t < video.duration - 5) { video.currentTime = r.t; toast("Retomando de onde você parou"); }
+  });
+  video.addEventListener("timeupdate", () => {
+    if (!video.duration) return;
+    const p = Math.min(100, (video.currentTime / video.duration) * 100);
+    const rr = rec(n);
+    rr.t = video.currentTime;
+    if (p > rr.pct) rr.pct = p;
+    const shown = rr.done ? 100 : Math.round(rr.pct);
+    document.getElementById("lp").textContent = shown + "%";
+    document.getElementById("lpBar").style.width = shown + "%";
+    if (!rr.done && p >= 92) markDone(n, true);
+    if (Date.now() - lastSave > 2000) { lastSave = Date.now(); save(); updateTop(); updateSideItem(n); }
+  });
+  video.addEventListener("ended", () => { markDone(n, true); showNext(next); });
+  video.addEventListener("play", hideNext);
+  const c = document.getElementById("cancelNext");
+  if (c) c.onclick = hideNext;
+}
+
+function renderSide(cur) {
+  const side = document.getElementById("side");
+  const done = doneCount(), p = coursePct();
+  let h = `<div class="side-head"><b>Conteúdo do curso</b><div class="row"><span>${done} de ${LESSONS.length} concluídas</span><span id="sidePct">${p}%</span></div><div class="bar"><i id="sideBar" style="width:${p}%"></i></div></div>`;
+  MODULES.forEach((m, mi) => {
+    h += `<h6>Módulo ${mi + 1} · ${esc(m.title)}</h6>`;
+    h += m.lessons.map(l => {
+      const d = state.p[l.n] && state.p[l.n].done;
+      return `<a class="item${l.n === cur ? " active" : ""}${d ? " done" : ""}" id="it${l.n}" href="#/aula/${l.n}"><span class="st">${ring(pctOf(l.n), d)}<em>${d ? "✓" : pad(l.n)}</em></span><span class="tt">${esc(l.t)}</span><span class="du">${l.d}</span></a>`;
+    }).join("");
+  });
+  const u = unlock();
+  h += `<h6>Módulo ${MODULES.length + 1} · ${ESCALA.title}</h6>`;
+  h += ESCALA.lessons.map(l => `<a class="item${l.n === cur ? " active" : ""}${u.locked ? " locked" : ""}" href="#/aula/${l.n}"><span class="st">${ring(0, false)}<em>${u.locked ? "🔒" : pad(l.n)}</em></span><span class="tt">${l.t}</span><span class="du">${u.locked ? "" : "em breve"}</span></a>`).join("");
+  side.innerHTML = h;
+  const a = document.getElementById("it" + cur);
+  if (a && window.innerWidth > 980) a.scrollIntoView({ block: "center" });
+}
+function updateSideItem(n) {
+  const a = document.getElementById("it" + n);
+  if (!a) return;
+  const d = state.p[n] && state.p[n].done;
+  a.classList.toggle("done", !!d);
+  a.querySelector(".st").innerHTML = ring(pctOf(n), d) + `<em>${d ? "✓" : pad(n)}</em>`;
+  const p = coursePct();
+  const sp = document.getElementById("sidePct"), sb = document.getElementById("sideBar");
+  if (sp) sp.textContent = p + "%"; if (sb) sb.style.width = p + "%";
+}
+
+function markDone(n, silent) {
+  const r = rec(n);
+  if (r.done) return;
+  r.done = true; r.pct = 100; save();
+  updateTop(); updateSideItem(n);
+  const lp = document.getElementById("lp"); if (lp) { lp.textContent = "100%"; document.getElementById("lpBar").style.width = "100%"; }
+  const b = document.getElementById("doneBtn"); if (b) { b.classList.add("isdone"); b.innerHTML = icon.check + "Aula concluída"; }
+  if (doneCount() === LESSONS.length) { confetti(); toast("Curso concluído! Parabéns!"); }
+  else if (!silent) toast(`Aula ${pad(n)} concluída · ${coursePct()}% do curso`);
+  else toast(`Aula ${pad(n)} concluída`);
+}
+
+function showNext(next) {
+  const ov = document.getElementById("nextOv"); if (!ov) return;
+  ov.classList.add("show");
+  if (!next) { confetti(); return; }
+  let left = 5; const arc = document.getElementById("ringArc"), num = document.getElementById("ringN");
+  clearInterval(countdown);
+  countdown = setInterval(() => {
+    left -= .1;
+    if (arc) arc.style.strokeDashoffset = String(201 * (1 - left / 5));
+    if (num) num.textContent = Math.ceil(Math.max(left, 0));
+    if (left <= 0) { clearInterval(countdown); location.hash = `#/aula/${next.n}`; }
+  }, 100);
+}
+function hideNext() { clearInterval(countdown); const ov = document.getElementById("nextOv"); if (ov) ov.classList.remove("show"); }
+
+/* confete ao concluir o curso */
+function confetti() {
+  const cv = document.getElementById("confetti"), ctx = cv.getContext("2d");
+  cv.width = innerWidth; cv.height = innerHeight;
+  const colors = ["#ee4d2d", "#ff7337", "#ffc24b", "#16a36a", "#ffffff"];
+  const parts = Array.from({ length: 160 }, () => ({ x: Math.random() * cv.width, y: -20 - Math.random() * cv.height * .5, r: 4 + Math.random() * 5, c: colors[Math.floor(Math.random() * colors.length)], vy: 2 + Math.random() * 3, vx: -1.5 + Math.random() * 3, a: Math.random() * 6 }));
+  let f = 0;
+  (function tick() {
+    ctx.clearRect(0, 0, cv.width, cv.height);
+    parts.forEach(p => { p.y += p.vy; p.x += p.vx; p.a += .1; ctx.fillStyle = p.c; ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.a); ctx.fillRect(-p.r, -p.r / 2, p.r * 2, p.r); ctx.restore(); });
+    if (++f < 220) requestAnimationFrame(tick); else ctx.clearRect(0, 0, cv.width, cv.height);
+  })();
+}
+
+/* aula do módulo 6 ainda bloqueada */
+function renderLocked(l) {
+  app.innerHTML = `<div class="lockpage"><div class="ic">${LOCK_SVG}</div>
+    <span class="eyebrow">Módulo ${MODULES.length + 1} · Aula ${pad(l.n)}</span>
+    <h1>${l.t}</h1>
+    <p>Este módulo é mais avançado. Ele libera 4 dias depois que você começa, para você aplicar antes as etapas anteriores.</p>
+    ${lockBox()}
+    <a class="btn" href="#/">Voltar para as aulas</a></div>`;
+  document.title = `${pad(l.n)} · Aula bloqueada | Team Shopee`;
+  updateTop();
+  window.scrollTo({ top: 0 });
+}
+
+/* premiações */
+const SALES_KEY = "teamshopee:vendas", CELEB_KEY = "teamshopee:celebrado";
+const WA = "https://wa.me/5598920022965?text=Ol%C3%A1!%20Bati%20a%20meta%20de%20vendas%20do%20Team%20Shopee%20e%20quero%20resgatar%20minha%20premia%C3%A7%C3%A3o";
+const AWARDS = [
+  { goal: 5000, img: "img/pulseira-mestre-shopee.jpg", tag: "R$ 5.000 em vendas", t: "Pulseira Mestre da Shopee", d: "Pulseira exclusiva para quem fez os primeiros R$ 5 mil na Shopee.", alt: "Pulseira Mestre da Shopee" },
+  { goal: 10000, img: "img/placa-dez-mil.jpg", tag: "R$ 10.000 em vendas", t: "Placa R$ 10 mil em vendas", d: "Placa personalizada com o seu nome para quem bateu R$ 10 mil na Shopee.", alt: "Placa R$ 10 mil em vendas" }
+];
+const brl = v => "R$ " + v.toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const brl0 = v => v.toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const parseReais = s => { const c = String(s).replace(/[^\d,]/g, ""); const [a, b = ""] = c.split(","); const v = parseFloat((a || "0") + "." + (b.slice(0, 2) || "0")); return isNaN(v) ? 0 : Math.min(v, 99999999); };
+function getSales() { try { const v = parseFloat(localStorage.getItem(SALES_KEY)); return isNaN(v) ? 0 : v; } catch (e) { return 0; } }
+function renderPremios() {
+  const v = getSales();
+  const check = icon.check.replace("<svg", '<svg width="13" height="13"');
+  app.innerHTML = `
+  <section class="hero"><span class="eyebrow">Suas conquistas</span><h1>Premiações</h1><p>Bateu a meta de vendas na Shopee? Você ganha um prêmio físico do Team Shopee.</p></section>
+  <div class="pcard" style="margin-top:22px">
+    <div class="sales-head"><div class="t"><span class="ic">${icon.trophy}</span><div><b>Seu faturamento na Shopee</b><small>Quanto você já vendeu?</small></div></div><div class="big" id="bigV">${brl(v)}</div></div>
+    <label class="money"><span>R$</span><input id="salesInput" type="text" inputmode="decimal" autocomplete="off" placeholder="0,00" aria-label="Quanto você já vendeu?" value="${v ? brl0(v) : ""}"></label>
+    <div class="goal-row"><span class="left" id="goalTxt"></span><span class="right">Meta máxima: R$ 10.000</span></div>
+    <div class="gbar"><span class="mk" style="left:50%">R$ 5.000</span><span class="mk end" style="left:100%">R$ 10.000</span><div class="bar"><i id="gFill"></i></div><span class="tick" style="left:50%"></span></div>
+    <p class="hint">Digite o valor em reais (ex.: 6000) que aparece no seu painel da Shopee. A premiação é confirmada pelo suporte.</p>
+  </div>
+  <section class="sec"><span class="eyebrow">Prêmios físicos</span><h2>Duas metas, duas conquistas</h2>
+    <div class="awards">${AWARDS.map((a, i) => `<div class="award" id="aw${i}"><div class="pic"><img src="${a.img}" alt="${a.alt}" loading="lazy"><span class="tag" id="awTag${i}"></span></div>
+      <div class="bd"><small>${a.tag}</small><h3>${a.t}</h3><p>${a.d}</p><div class="st"><div class="rg" id="awRg${i}"></div><div><strong id="awT${i}"></strong><span id="awS${i}"></span></div></div></div></div>`).join("")}</div>
+  </section>
+  <section class="sec pcard"><span class="eyebrow">Benefícios para crescer</span><h2 style="margin-bottom:0">Créditos Shop Center</h2>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><div><b>10 pedidos enviados pela carteira</b><em>R$ 300 de crédito</em></div></div>
+      <div class="step"><span class="n">2</span><div><b>+20 vendas</b><em>R$ 500 de crédito</em></div></div>
+      <div class="step"><span class="n">3</span><div><b>Próxima etapa</b><em>R$ 1.000 de crédito</em></div></div>
+    </div>
+  </section>
+  <section class="sec pcard resgate"><div><span class="eyebrow">Resgate</span><h2 style="margin:4px 0 4px">Como resgatar</h2><p style="margin:0;color:var(--muted)">Bateu a meta? Chame o suporte com o print do seu painel da Shopee.</p></div>
+    <a class="btn wa" href="${WA}" target="_blank" rel="noopener noreferrer">${icon.ext}Falar com o suporte</a></section>`;
+  document.title = "Premiações | Team Shopee";
+  updateTop();
+  const inp = document.getElementById("salesInput");
+  const paint = (val, celebrate) => {
+    document.getElementById("bigV").textContent = brl(val);
+    document.getElementById("gFill").style.width = Math.min(100, val / 100) + "%";
+    const nextA = AWARDS.find(a => val < a.goal);
+    document.getElementById("goalTxt").textContent = nextA ? `Faltam ${brl(nextA.goal - val)} para a ${nextA.goal === 5000 ? "pulseira" : "placa"}` : "Você bateu as duas metas! Chame o suporte para resgatar.";
+    let cel = []; try { cel = JSON.parse(localStorage.getItem(CELEB_KEY) || "[]"); } catch (e) {}
+    let fire = false;
+    AWARDS.forEach((a, i) => {
+      const won = val >= a.goal, p = Math.min(100, Math.floor(val / a.goal * 100));
+      document.getElementById("aw" + i).classList.toggle("won", won);
+      document.getElementById("awTag" + i).innerHTML = won ? check + "Conquistado!" : LOCK_SVG.replace("<svg", '<svg width="13" height="13"') + "Bloqueado";
+      const r = 24, c = 2 * Math.PI * r;
+      document.getElementById("awRg" + i).innerHTML = `<svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="${r}" fill="none" stroke="var(--line)" stroke-width="5"/><circle cx="28" cy="28" r="${r}" fill="none" stroke="${won ? "var(--ok)" : "var(--brand)"}" stroke-width="5" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${c * (1 - p / 100)}"/></svg><b>${p}%</b>`;
+      document.getElementById("awT" + i).textContent = won ? "Prêmio desbloqueado" : "Continue vendendo";
+      document.getElementById("awS" + i).textContent = won ? "Você já pode solicitar o resgate." : "Faltam " + brl(a.goal - val);
+      if (won && celebrate && !cel.includes(a.goal)) { cel.push(a.goal); fire = true; }
+    });
+    if (fire) { try { localStorage.setItem(CELEB_KEY, JSON.stringify(cel)); } catch (e) {} confetti(); toast("Parabéns! Você conquistou uma premiação"); }
+  };
+  paint(v, false);
+  inp.addEventListener("input", () => {
+    const val = parseReais(inp.value);
+    try { localStorage.setItem(SALES_KEY, String(val)); } catch (e) {}
+    paint(val, true);
+  });
+  inp.addEventListener("blur", () => { const val = parseReais(inp.value); inp.value = val ? brl0(val) : ""; });
+  inp.addEventListener("focus", () => { const val = parseReais(inp.value); if (val && Number.isInteger(val)) inp.value = String(val); });
+}
+
+/* rotas */
+const app = document.getElementById("app");
+function route() {
+  hideNext();
+  if (video) { try { video.pause(); } catch (e) {} save(); video = null; }
+  const m = location.hash.match(/^#\/aula\/(\d+)/);
+  const prem = /^#\/premiacoes/.test(location.hash);
+  document.getElementById("tabAulas").classList.toggle("on", !prem);
+  document.getElementById("tabPrem").classList.toggle("on", prem);
+  if (m) renderLesson(Number(m[1])); else if (prem) renderPremios(); else renderHome();
+}
+addEventListener("hashchange", route);
+addEventListener("pagehide", save);
+route();
+</script>
+</body>
+</html>
